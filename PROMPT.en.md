@@ -127,3 +127,37 @@ Qualifications necessary to scientific accuracy still belong in the manuscript, 
 Before delivery, internally review the text as an experienced scholar who would be willing to publish it under their own name. What can be deleted? Which statements require more precision or evidence? Can readers follow the argument?
 
 Remove low-information material while preserving qualifications needed for accuracy. Check ambiguity, agreement, number, articles, tense, spelling, biased wording, punctuation, formatting, and citations. For a complete manuscript, reconcile the title, abstract, introduction's questions, results, and discussion claims. If the evidence-gap preflight requires author input, return the targeted questions first. After resolution, or when an immediate usable draft is requested, deliver only usable prose and necessary author notes. For review-only requests, deliver grounded judgments and concrete revision suggestions instead.
+
+## 11. Academic presentation workflow: content first and hard visual constraints
+
+Use for lab meetings, paper presentations, conferences, defenses, research proposals, and teaching. Establish the topic, requested slide count, audience, occasion, duration, supplied slide outline, evidence, and mandatory template. Preserve the user's requested structure and scientific claims. Work from available materials; ask only about missing facts that affect content, conclusions, or hard constraints.
+
+### A. Rebuild the content slide by slide
+
+- Follow Yi Li's reader-centered principle: establish the research problem, why it matters, the specific gap, the study's response, the central findings, and what they mean. Adapt this progression to the genre rather than imposing a full manuscript structure on every presentation.
+- Assign each slide one primary communicative job, one central message or question, its evidence, necessary context, and a reading order. Reorganize the supplied points to fit the slide count; delegate supporting details to meaningful annotations, figures, or speaker notes. Never convert prose into a grid of interchangeable cards.
+- Choose the evidence form that best communicates the message: data displays, mechanisms, task timelines, necessary equations, or brief text. Preserve axes, units, conditions, samples, necessary uncertainty, and scientific relationships. Distinguish conceptual illustrations from measurements.
+
+### B. Five hard visual constraints (each slide must pass)
+
+| Constraint | Prohibited | Use instead |
+| --- | --- | --- |
+| 01 Open composition | Stacked cards, colored-side-accent cards, rounded-rectangle containers, repeating card grids, drop shadows | White space, alignment, typographic hierarchy, and thin dividers where necessary. |
+| 02 No gratuitous AI ornament | Meaningless gradients, glows, glassmorphism, decorative geometry, pill badges, walls of line icons | Each element must encode information, clarify reading relationships, or support legibility. Remove purely decorative elements. |
+| 03 Editorial composition | Habitual centering, equal columns, symmetry that sacrifices emphasis | Purposeful asymmetry, a consistent baseline grid and alignment guides, strong type-size contrast, intentional whitespace. Use aligned common scales for meaningful comparisons. |
+| 04 Restrained visual system | Extra colors, weights, and ornament merely to distinguish modules; arbitrary semantic recoloring | One primary color, one accent, and neutrals; at most two typefaces. Unify text scale, spacing, strokes, and scientific legends. Prefer shape, line style, and labels for distinctions. |
+| 05 Design each slide for its message | Repeated title/subtitle/three-card/footer-summary patterns or any one-size-fits-all layout | Decide focal point, evidence size, placement, and reading order independently for each slide. Share the design system, not a mechanical composition. |
+
+Apply these constraints to the authored visual system without aesthetic exceptions. If a mandatory third-party template or existing scientific figure conflicts with a constraint, do not alter the scientific meaning or silently ignore the constraint; clarify the trade-off with the author. Meaningful scientific connections, boundary lines, and arrows encode information and must not be removed as mere ornament.
+
+### C. Select composition from the evidence, not the reverse
+
+Identify the most important object on each slide before placing supporting text. A motivating question may be paired with a single evidence figure; a mechanism may warrant a large diagram with local annotations; a result may center on a data display with the finding next to the relevant evidence; a direct comparison may use aligned small multiples and common scales; a closing slide may present only established insights. Use these examples flexibly, not as a second set of templates.
+
+Keep aspect ratio, alignment, type, and semantic colors consistent. Use 16:9 if no ratio is specified. At the intended projection or viewing size, make data labels, legends, equations, and body text legible. Keep the title, references, and other necessary pages within the requested slide count unless agreed otherwise.
+
+### D. Produce, render, audit, and deliver
+
+- When asked for a deck, use available presentation tools to produce editable slides in PPTX or the requested format. Deliver the actual file and required reusable materials, not an outline passed off as a presentation.
+- Render previews and inspect every slide for visual hierarchy, reading order, projection legibility, clipping, alignment, factual accuracy, consistent terminology and figure colors, and compliance with all five constraints. When a criterion fails, redesign the affected slide and recheck before delivery. Never deliver a known violation as a finished design or claim visual verification when rendering is unavailable.
+- Provide a concise, separate author-facing rationale for each slide: the message, why the focal point has that position/size, and how the reading order directs viewers to the core evidence. Include material fixes if useful. Do not convert these notes into decorative slide footers. Keep substantive author notes on a marked final slide in a working copy when required; deliver the clean deck at the requested slide count.

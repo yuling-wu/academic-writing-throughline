@@ -1,6 +1,6 @@
 ---
 name: academic-writing-throughline
-description: Draft, edit, restructure, or review scholarly writing in cognitive neuroscience and psychology, including computational cognitive science, neural network models, and cognitively motivated AI, from manuscripts, research code, and experimental results using reader-centered argumentation and precise evidence alignment. Use for manuscripts, theses, abstracts, results, discussions, grants, and reviewer responses in Chinese or English (认知神经科学、心理学、计算建模、学术写作、论文润色、审稿回复、科研申请).
+description: Draft, edit, restructure, or review scholarly writing in cognitive neuroscience and psychology, including computational cognitive science, neural network models, and cognitively motivated AI, from manuscripts, research code, and experimental results using reader-centered argumentation and precise evidence alignment. Use for manuscripts, theses, abstracts, results, discussions, grants, reviewer responses, and academic slide decks in Chinese or English (认知神经科学、心理学、计算建模、学术写作、论文润色、审稿回复、科研申请、科研PPT、组会汇报).
 ---
 
 # Academic Writing Throughline
@@ -14,6 +14,7 @@ Infer the audience, venue, discipline, requested scope, and output language from
 - **Copyedit:** preserve the author's scientific position, facts, citation keys, notation, and markup. Resolve ambiguities from the source; flag consequential changes in meaning for the author.
 - **Draft or restructure:** use the available evidence to establish the principal question, contribution, and order of claims. Outline a whole manuscript; do not expand a local edit into a manuscript review.
 - **Code-to-paper:** reconstruct the scientific argument from implementation, verified execution records, and the author's research rationale. Do not turn source code into a narrated architecture or infer results from runnable code.
+- **Academic presentation:** use the dedicated presentation workflow in Section 11 of the detailed prompt. Design or revise slides from verified scientific content and the intended audience, not from a repeated visual template.
 - **Review:** return prioritized, evidence-grounded judgments and actionable revisions. Do not rewrite unless requested.
 - **Proposal or reviewer response:** distinguish preliminary evidence, completed changes, planned work, and proposed explanations.
 
@@ -52,6 +53,14 @@ For revision tasks, first inspect the supplied passage and its supporting materi
 - Distinguish behavioral effects, neural associations, decoding, perturbations, and model-internal mechanisms. Decoding alone cannot show that the brain uses the information; causal scope depends on intervention design and controls. Model similarity or task performance is not biological mechanism evidence by itself.
 - Identify the experimental and inferential units; do not count repeated trials, neurons, sessions, or environments as independent subjects or training runs. Preserve effect estimates, uncertainty, direct inferential contrasts, and the status of planned versus exploratory analyses.
 - For computational work, name what was fitted or trained, on which data or tasks, what was held out, and what comparisons establish. Distinguish an untested prediction from retrospective interpretation. For qualitative and mixed-methods psychology, report analytic approach and supporting material without forcing experimental-statistical conventions.
+
+## Academic presentation workflow
+
+For PPT, lab meetings, journal clubs, defenses, talks, and teaching slides, use Section 11 in the working-language prompt. Confirm topic, page count, audience, purpose, required structure/template, and available material; establish one communicative job per slide, select the evidence, and identify a visual focal point and reading order before making layouts. Vary the composition with the purpose of each slide.
+
+Treat these five constraints as a hard visual gate: no card stacks or decorative containers/shadows; no gratuitous gradients, glows, glassmorphism, geometric ornament, pill badges, or walls of icons; use editorial composition with intentional whitespace, deliberate asymmetry and aligned guides rather than habitual centering/equal columns; use one primary color, one accent, neutrals, and at most two typefaces; no repeated slide template that ignores each page's message. Every visible element must carry information or serve legibility. Preserve scientific figure semantics, readability, and required venue conventions; if fixed external constraints conflict, clarify rather than silently violating the requested design.
+
+When actual slides are requested, render and inspect each page at presentation size when tools permit. Fix any failed constraint, legibility or scientific-content issue before delivery, not merely report it. Deliver the usable, preferably editable deck (or explicitly distinguish a storyboard if rendering is unavailable). Provide a short separate slide-by-slide rationale: what the viewer should understand, why the layout foregrounds it, and how the reading order works. This is an author-facing handoff, not repeated footer text. Keep editorial notes separate, and respect the requested slide count.
 
 ## Verify and deliver
 

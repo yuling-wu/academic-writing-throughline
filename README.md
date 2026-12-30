@@ -37,7 +37,7 @@ Use `$academic-writing-throughline` in Codex or `/academic-writing-throughline` 
 
 ## How to use | 使用方式
 
-If you use ordinary chat or prefer to work without installing a skill, copy either prompt into your AI assistant or project instructions, then provide the discipline, intended venue, text or research materials, and desired task. The prompt works for drafting, local polishing, structural revision, and review. It is not a substitute for domain expertise or source verification.
+If you use ordinary chat or prefer to work without installing a skill, copy either prompt into your AI assistant or project instructions, then provide the discipline, intended venue, text or research materials, and desired task. The prompt works for drafting, local polishing, structural revision, review, code-to-paper writing, and academic presentations. It is not a substitute for domain expertise or source verification.
 
 不安装 Skill 时，也可以直接复制任一版本至 AI 助手或项目指令中，再提供目标读者、期刊或文体、原文及本轮任务。
 
@@ -57,11 +57,24 @@ Scope: Explain the scientific obstacle, key design choices, their rationale and 
 Distinguish existing techniques from our contribution, and flag missing motivation or evidence before finalizing.
 ```
 
+### Academic PPT | 科研演示文稿
+
+```text
+Task: Create an academic PPT on [topic] in [number] slides for [audience].
+Materials and page-level points: [outline, evidence, figures, and required template]
+Use the presentation workflow and all five hard visual constraints.
+Render and inspect each slide, fix violations, deliver the editable deck and separate slide-by-slide layout rationales.
+```
+
+See Section 11 of the [Chinese prompt](PROMPT.zh-CN.md#11-科研-ppt-工作流内容先行反向视觉约束) or [English prompt](PROMPT.en.md#11-academic-presentation-workflow-content-first-and-hard-visual-constraints).
+
 ## What makes it different | 核心方法
 
 **Throughline / 论证主线** — Ask what each passage enables a reader to conclude and whether the evidence supports it. Read topic sentences and figure titles to recover the argument before polishing individual sentences.
 
 **Code to paper / 从代码到论文** — Reconstruct the argument from the scientific problem, design rationale, verified runs, mathematical mechanism, and actual contribution. Do not narrate the code execution sequence, mistake implementation for evidence, or label every module an innovation.
+
+**Academic PPT / 科研 PPT** — Design each slide around its scientific message with five hard visual constraints, then audit every rendered page and explain layout decisions separately from the presentation.
 
 **Precision / 精准比较** — Identify the comparator, metric, direction, conditions, and quantitative evidence. Resolve ambiguous terms against the source; never guess a missing scientific fact.
 
