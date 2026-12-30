@@ -74,7 +74,7 @@ See Section 11 of the [Chinese prompt](PROMPT.zh-CN.md#11-科研-ppt-工作流�
 
 **Code to paper / 从代码到论文** — Reconstruct the argument from the scientific problem, design rationale, verified runs, mathematical mechanism, and actual contribution. Do not narrate the code execution sequence, mistake implementation for evidence, or label every module an innovation.
 
-**Academic PPT / 科研 PPT** — Design each slide around its scientific message with five hard visual constraints, then audit every rendered page and explain layout decisions separately from the presentation.
+**Academic PPT / 科研 PPT** — Build the scientific argument before slides, test the title sequence, center each result on an annotated and cited evidential comparison, and design within five hard visual constraints. Render and audit every page; explain layout decisions separately from the presentation.
 
 **Precision / 精准比较** — Identify the comparator, metric, direction, conditions, and quantitative evidence. Resolve ambiguous terms against the source; never guess a missing scientific fact.
 
@@ -129,6 +129,7 @@ See Section 11 of the [Chinese prompt](PROMPT.zh-CN.md#11-科研-ppt-工作流�
 - [sciwrite](https://github.com/labarba/sciwrite).
 - [academic-writing-skill](https://github.com/felixschrimpff/academic-writing-skill).
 - [academic-research-skills](https://github.com/Imbad0202/academic-research-skills).
+- [Academic PPTX](https://github.com/Gabberflast/academic-pptx-skill) by Gabberflast — academic talk structure, takeaway titles, evidence and citation discipline, and presentation QA; independently adapted to the editorial visual constraints and cognitive neuroscience context of this skill. No upstream templates or implementation scripts are required.
 
 ## Contributions
 
