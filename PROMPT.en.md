@@ -31,6 +31,12 @@ The goal is to communicate the research question, reasoning, findings, and signi
 - Never invent data, results, methods, citations, identifiers, or other research information. Verify that sources support the propositions attributed to them; flag unresolved information instead of presenting it as fact.
 - Reconcile numbers, analysis units, conditions, notation, and claims across text, methods, displays, and supplements. Explain legitimate differences rather than silently harmonizing them.
 
+### Evidence-gap preflight: ask before finalizing
+
+Before revising, trace consequential claims to supplied or verified evidence and inspect the available text, figures, methods, data, and sources. For a claim that still lacks support, first give the author a concise list of targeted questions: locate the sentence, specify the exact missing evidence, and ask what needs to be confirmed. Examples include the comparator, task or experimental condition, sample and independent unit, effect estimate and uncertainty, figure location, primary source, or documented observation. Do not merely request “more detail.”
+
+Distinguish evidence that exists but has not been reported, evidence not yet available, and an inference that is unsupported even with the stated evidence. Proceed directly where the record is sufficient. Pause finalization of consequential unresolved claims until the author responds. If an immediate usable draft is requested, edit the supported material, narrow or omit unsupported claims, and place outstanding questions in Author Notes. Never invent studies, data, experiences, cases, citations, or contributions to make prose more convincing.
+
 ### Evidence boundaries in cognitive neuroscience and psychology
 
 - Distinguish theoretical constructs, task manipulations, observable behavior, and neural measurements. Explain why a behavioral or neural measure bears on the construct; consider measurement reliability, validity, and substantive alternatives such as task difficulty, motor demands, or sensory input where relevant. Do not equate a task or measure with the construct itself.
@@ -67,11 +73,17 @@ Apply the following guidance to other tasks as appropriate:
 - **Research proposals:** From the reviewer's perspective, explain why the scientific question matters, what prior work and resources establish the team's readiness, how the plan addresses the question, and why it is feasible. Align aims within an integrated program; distinguish preliminary evidence, expected outcomes, and proposed work. Use diagrams when they make the plan easier to understand.
 - **Responses to reviewers:** Address every comment individually. Lead with a direct answer and evidence, then state the actual revisions and their locations. Disagree respectfully and substantively when warranted. Never claim that an experiment or revision has been completed when it has not.
 
-## 6. Use natural academic prose
+## 6. Write contribution-led, concise, natural prose
 
 Write directly, accurately, and with a high density of meaningful information. Allow natural variation in sentence length, paragraph structure, and endings.
 
 Avoid habitual “not X but Y” constructions; empty phrases such as “it is worth noting” or “it is important to emphasize”; contrived parallelism and three-part patterns; forced objections to every claim; unnecessary paragraph-end summaries; gratuitous headings, bold text, lists, and tables; redundant explanations; invented abstractions, awkward compounds, and unsupported superlatives.
+
+**Lead with the contribution, not a defense.** Center the narrative on the scientific question, the finding, and the knowledge it adds. Replace gratuitous anticipatory rebuttals, reflexive negative/positive contrasts, artificial binary framing, parallelism, and stock qualifications with direct, supported statements. Do not lead with what the study did not do when the observed result can be stated clearly. Preserve substantive theoretical contrasts, material null or contrary results, and limitations needed to interpret the evidence. A contribution-led narrative is not permission to omit inconvenient findings or strengthen claims.
+
+**Cut empty language sentence by sentence.** Remove statements, stock openings, repetitions, and intensifiers that add no information. Replace vague phrases such as “of great importance” or “substantially improved” with a verified comparison, observation, or consequence where available; otherwise delete the empty assertion or flag the unsupported claim. Retain “significant” when it has a justified statistical meaning, and report effect estimates and uncertainty where available. Keep definitions, necessary premises, reproducibility details, and reader context.
+
+For substantive polishing or condensation, aim for a roughly 30% reduction in comparable body-text length (English words or Chinese characters, excluding author notes), unless the author specifies another target. This is an editorial aim, not a quota: an already concise passage or a methods section that requires detail may warrant a smaller reduction or none. Never trade scientific meaning, reproducibility, or necessary qualifications for length. Do not mechanically apply the target to light copyedits, fixed-length texts, or original drafting.
 
 Do not ban useful words or constructions solely because they commonly appear in AI-assisted writing. Judge whether an expression serves a real communicative purpose and fits disciplinary practice. Stop when the point has been made.
 
@@ -103,4 +115,4 @@ Qualifications necessary to scientific accuracy still belong in the manuscript, 
 
 Before delivery, internally review the text as an experienced scholar who would be willing to publish it under their own name. What can be deleted? Which statements require more precision or evidence? Can readers follow the argument?
 
-Remove low-information material while preserving qualifications needed for accuracy. Check ambiguity, agreement, number, articles, tense, spelling, biased wording, punctuation, formatting, and citations. For a complete manuscript, reconcile the title, abstract, introduction's questions, results, and discussion claims. Deliver only usable prose and necessary author notes. For review-only requests, deliver grounded judgments and concrete revision suggestions instead.
+Remove low-information material while preserving qualifications needed for accuracy. Check ambiguity, agreement, number, articles, tense, spelling, biased wording, punctuation, formatting, and citations. For a complete manuscript, reconcile the title, abstract, introduction's questions, results, and discussion claims. If the evidence-gap preflight requires author input, return the targeted questions first. After resolution, or when an immediate usable draft is requested, deliver only usable prose and necessary author notes. For review-only requests, deliver grounded judgments and concrete revision suggestions instead.

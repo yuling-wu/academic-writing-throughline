@@ -59,6 +59,10 @@ Return the revised prose and necessary author notes.
 
 **Inference / 逻辑检验** — Validate the premise behind each consequential inference. Distinguish competing explanations where warranted and make the actual purpose of successive experiments clear.
 
+**Contribution-led revision / 正向科学叙事** — Lead with supported findings, remove reflexive defensive contrasts, and cut redundant prose. Aim for roughly 30% compression in substantive polishing when the evidence and necessary detail permit; retain scientifically material limitations.
+
+**Evidence-gap preflight / 证据缺口预审** — Before finalizing unsupported claims, ask the author focused questions about missing comparisons, data, or sources. Use verified evidence, never invented details.
+
 ### Example | 改写示例
 
 *Illustrative invented result / 以下结果仅用于演示：* Neural activity from a recorded population predicts the upcoming choice above chance on held-out trials; no perturbation or behavioral mediation analysis was performed.
@@ -87,6 +91,7 @@ Return the revised prose and necessary author notes.
 - Reader-centered organization, reverse outlining, and coherent paragraphs.
 - Traceable claims, consistent quantitative reporting, and calibrated uncertainty.
 - Natural disciplinary prose, not mechanical templates or AI-detection evasion.
+- Contribution-led writing, evidence before emphasis, and compression without loss of scientific meaning.
 - Separate publication-ready prose from editorial notes, without hiding limitations.
 - Human authors retain responsibility for verification, disclosure, and publication.
 
