@@ -51,9 +51,17 @@ Scope: Preserve the scientific claims, numbers, notation and citations.
 Return the revised prose and necessary author notes.
 ```
 
+```text
+Task: Draft a manuscript section from the supplied research code and experiment records.
+Scope: Explain the scientific obstacle, key design choices, their rationale and evidence.
+Distinguish existing techniques from our contribution, and flag missing motivation or evidence before finalizing.
+```
+
 ## What makes it different | 核心方法
 
 **Throughline / 论证主线** — Ask what each passage enables a reader to conclude and whether the evidence supports it. Read topic sentences and figure titles to recover the argument before polishing individual sentences.
+
+**Code to paper / 从代码到论文** — Reconstruct the argument from the scientific problem, design rationale, verified runs, mathematical mechanism, and actual contribution. Do not narrate the code execution sequence, mistake implementation for evidence, or label every module an innovation.
 
 **Precision / 精准比较** — Identify the comparator, metric, direction, conditions, and quantitative evidence. Resolve ambiguous terms against the source; never guess a missing scientific fact.
 

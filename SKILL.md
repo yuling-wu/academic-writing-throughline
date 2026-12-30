@@ -1,6 +1,6 @@
 ---
 name: academic-writing-throughline
-description: Draft, edit, restructure, or review scholarly writing in cognitive neuroscience and psychology, including computational cognitive science, neural network models, and cognitively motivated AI, using reader-centered argumentation and precise evidence alignment. Use for manuscripts, theses, abstracts, results, discussions, grants, and reviewer responses in Chinese or English (认知神经科学、心理学、计算建模、学术写作、论文润色、审稿回复、科研申请).
+description: Draft, edit, restructure, or review scholarly writing in cognitive neuroscience and psychology, including computational cognitive science, neural network models, and cognitively motivated AI, from manuscripts, research code, and experimental results using reader-centered argumentation and precise evidence alignment. Use for manuscripts, theses, abstracts, results, discussions, grants, and reviewer responses in Chinese or English (认知神经科学、心理学、计算建模、学术写作、论文润色、审稿回复、科研申请).
 ---
 
 # Academic Writing Throughline
@@ -13,6 +13,7 @@ Infer the audience, venue, discipline, requested scope, and output language from
 
 - **Copyedit:** preserve the author's scientific position, facts, citation keys, notation, and markup. Resolve ambiguities from the source; flag consequential changes in meaning for the author.
 - **Draft or restructure:** use the available evidence to establish the principal question, contribution, and order of claims. Outline a whole manuscript; do not expand a local edit into a manuscript review.
+- **Code-to-paper:** reconstruct the scientific argument from implementation, verified execution records, and the author's research rationale. Do not turn source code into a narrated architecture or infer results from runnable code.
 - **Review:** return prioritized, evidence-grounded judgments and actionable revisions. Do not rewrite unless requested.
 - **Proposal or reviewer response:** distinguish preliminary evidence, completed changes, planned work, and proposed explanations.
 
@@ -26,6 +27,16 @@ Apply these diagnostics at the scale of the requested task; do not produce a rit
 2. **Make comparisons interpretable.** Specify the compared entities, reference condition, metric, direction, scope, and quantitative evidence when available. Resolve ambiguous referents or qualifiers against the source. If equally plausible readings would change the scientific meaning and the materials cannot resolve them, ask the author a targeted question or mark the point in author notes. Do not guess.
 3. **Test the inference.** Before writing “therefore,” check what the observations actually establish and which premise connects them to the conclusion. Narrow unsupported claims or flag the missing evidence. At experiment boundaries, explain the next test's intellectual role; distinguish competing explanations where appropriate, but do not invent prospective hypotheses for replication, extension, or exploratory work.
 4. **Edit for information flow.** Give paragraphs a recognizable point; let sentence openings establish context and new information carry emphasis. Keep terms stable and make actors, verbs, and references clear. Prefer direct disciplinary prose to redundant summaries, mechanical transitions, or performative hedging.
+
+## Turn research code and results into a paper
+
+When drafting from a repository, notebooks, or experimental outputs, reconstruct the scientific case before writing. Use the amount of source inspection appropriate to the requested scope.
+
+1. Establish which code, configuration, data, checkpoints, experiment logs, result tables, and figures correspond to the actual study. Separate implemented options, executed conditions, exploratory branches, and verified findings; code comments or unexecuted tests are not empirical evidence. Identify the research question and concrete limitation of existing approaches from the author's materials and verified literature, asking about missing rationale rather than inventing a motivation.
+2. Translate each scientifically consequential design choice into a chain: what technical or scientific problem it addresses, why this choice is suitable, how it works, how it differs from a relevant alternative, and what evidence tests its contribution. Explain how design choices depend on one another; group them by scientific function, not file order, workflow order, or independent module marketing. Do not assert necessity or superiority without appropriate derivation, ablation, or comparison.
+3. Use equations to convey a meaningful model assumption, mechanism, constraint, derivation, or objective, and connect the mathematical relation to a prediction or interpretation where appropriate. Include formal details required for unambiguous reproduction even when routine; avoid merely translating every computation into notation or claiming theoretical depth from equation count.
+4. Distinguish established techniques, adaptations, and work-specific contributions. Articulate the substantive increment and supporting evidence; reused modules, routine engineering, and combinations are not automatically distinct innovations. Check novelty against relevant prior work or qualify it pending verification.
+5. Outline by question, obstacle, design rationale, mechanism, evidence, and insight as applicable. Allocate prose and figures according to scientific importance; compress standard implementation and put secondary details in Methods or supplementary material without sacrificing reproduction. In Results, report observations and inferential contrasts rather than program execution order. In Methods, preserve actual implementation details when needed. Use this logic flexibly, not as a rigid sequence of headings.
 
 ## Revise for contribution, density, and evidence
 
